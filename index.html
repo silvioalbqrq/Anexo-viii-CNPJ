@@ -151,7 +151,8 @@ tbody tr:hover{background:var(--panel)}
 .more:hover{color:var(--green);text-decoration:underline}
 .empty{padding:30px;text-align:center;color:var(--muted)}
 /* Dialog */
-.drawer{position:fixed;top:0;right:0;bottom:0;margin:0 0 0 auto;width:min(480px,94vw);max-width:none;height:100dvh;max-height:none;border:0;border-left:4px solid var(--green);padding:0;background:var(--card);color:var(--ink);box-shadow:-12px 0 40px rgba(23,33,27,.25);display:flex;flex-direction:column}
+.drawer{position:fixed;top:0;right:0;bottom:0;margin:0 0 0 auto;width:min(480px,94vw);max-width:none;height:100dvh;max-height:none;border:0;border-left:4px solid var(--green);padding:0;background:var(--card);color:var(--ink);box-shadow:-12px 0 40px rgba(23,33,27,.25);flex-direction:column}
+.drawer[open]{display:flex}
 .drawer::backdrop{background:rgba(18,61,44,.45)}
 @keyframes drawer-in{from{transform:translateX(105%)}to{transform:none}}
 @media(prefers-reduced-motion:no-preference){.drawer[open]{animation:drawer-in .22s ease}}
