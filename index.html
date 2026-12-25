@@ -81,7 +81,7 @@ nav.pills a.active{background:var(--ink);color:#fff}
 .eyebrow{color:var(--accent);font-size:0.75rem;font-weight:800;letter-spacing:.16em;
   text-transform:uppercase;margin:0 0 14px}
 .eyebrow::before{content:"• "}
-h1,h2,h3,.serif{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600}
 .hero h1{font-size:clamp(34px,4.4vw,58px);line-height:1.05;margin:0 0 18px;color:var(--ink)}
 .lead{color:var(--muted);font-size:1.125rem;max-width:60ch;margin:0}
 .lead b{color:var(--ink)}
@@ -193,7 +193,7 @@ footer .fine{font-size:0.8125rem;color:var(--muted);max-width:75ch;margin:0 auto
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="./"><span class="logo"><svg aria-hidden="true" focusable="false" width="27" height="27" viewBox="0 0 64 64"><rect x="31" y="9" width="23" height="30" rx="3" fill="#D98A2B"/><path d="M12 19a3 3 0 0 1 3-3h14l8 8v24a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z" fill="#F6F1E5"/><path d="M29 16l8 8h-8z" fill="#D7CDB5"/><rect x="17" y="30" width="13" height="3.4" rx="1.7" fill="#123D2C"/><rect x="17" y="37" width="13" height="3.4" rx="1.7" fill="#5F6A60"/><circle cx="44" cy="45" r="11" fill="#9B2D23" stroke="#F6F1E5" stroke-width="2.5"/><path d="M39.5 45.2l3.2 3.2 5.8-6" fill="none" stroke="#F6F1E5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>
+<a class="brand" href="./"><span class="logo"><svg aria-hidden="true" focusable="false" width="27" height="27" viewBox="0 0 64 64"><rect x="12" y="13" width="40" height="38" rx="5" fill="#F6F1E5"/><path d="M12 18a5 5 0 0 1 5-5h30a5 5 0 0 1 5 5v8H12z" fill="#D98A2B"/><rect x="18" y="31" width="28" height="3.6" rx="1.8" fill="#123D2C"/><rect x="18" y="38.5" width="20" height="3.6" rx="1.8" fill="#5F6A60"/><circle cx="46" cy="47" r="10.5" fill="#9B2D23" stroke="#F6F1E5" stroke-width="2.5"/><path d="M41.8 47.2l3 3 5.4-5.6" fill="none" stroke="#F6F1E5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>
 <small>CNPJ · IN RFB 2.119/2022 e 2.333/2026</small>
 <strong>Anexo II — Documentos e Orientações</strong></span></a>
 <nav class="pills" aria-label="Principal">
@@ -313,7 +313,6 @@ const DADOS=[
 {id:"1.1.25",cat:"inscricao",nj:"217-8",cod:"1.1.25",titulo:"Estabelecimento no Brasil de sociedade estrangeira",dataEvento:"Data de registro do ato de deliberação",ato:"Deliberação de instalação + nomeação do representante no País (JC ou RCPJ). Primeiro estabelecimento = matriz.",baseLegal:"CC arts. 1134–1141; DL 2.627/1940; Leis 8.934/1994, 6.015/1973, 4.131/1962."},
 {id:"1.1.26",cat:"inscricao",nj:"219-4",cod:"1.1.26",titulo:"Estabelecimento de empresa binacional argentino-brasileira",dataEvento:"Data de registro do ato de deliberação",ato:"Deliberação + nomeação do representante (JC ou RCPJ). Primeiro = matriz.",baseLegal:"Tratado do Estatuto das Binacionais."},
 {id:"1.1.27",cat:"inscricao",nj:"221-6",cod:"1.1.27",titulo:"Empresa domiciliada no exterior",dataEvento:"Data da transmissão da solicitação",ato:"Ato de constituição + poderes do representante legal + ID do representante no país de origem. OBS (IN 2.333/2026): inscrição somente nas situações do Anexo I previstas para empresa domiciliada no exterior.",baseLegal:"CC art. 224; Dec. 8.742/2016; Lei 14.195/2021 arts. 22–34."},
-{id:"1.1.28",cat:"inscricao",nj:"222-4",cod:"1.1.28",titulo:"Clube de investimento",dataEvento:"Data de registro da deliberação",ato:"Estatuto na Bolsa de Valores e no RTD.",baseLegal:"CC art. 221; IN CVM 494/2011."},
 {id:"1.1.29",cat:"inscricao",nj:"222-4",cod:"1.1.29",titulo:"Clube de investimento — inscrição automática CVM",dataEvento:"— (automática CVM)",ato:"Inscrição automática pela CVM.",baseLegal:"—"},
 {id:"1.1.30",cat:"inscricao",nj:"223-2",cod:"1.1.30",titulo:"Sociedade simples pura",dataEvento:"Data de registro do contrato social",ato:"Contrato social no RCPJ; ou na OAB (advogados).",baseLegal:"CC; Lei 8.906/1994 arts. 15–17."},
 {id:"1.1.31",cat:"inscricao",nj:"224-0",cod:"1.1.31",titulo:"Sociedade simples Ltda",dataEvento:"Data de registro do contrato social",ato:"Contrato social no RCPJ.",baseLegal:"CC."},
@@ -330,7 +329,6 @@ const DADOS=[
 {id:"1.1.42",cat:"inscricao",nj:"306-9",cod:"1.1.42",titulo:"Fundação privada",dataEvento:"Data de registro do estatuto",ato:"Estatuto + ata de nomeação do dirigente no RCPJ.",baseLegal:"CC arts. 62–68."},
 {id:"1.1.43",cat:"inscricao",nj:"307-7",cod:"1.1.43",titulo:"Serviço social autônomo",dataEvento:"Data de registro do estatuto",ato:"Estatuto + ata de constituição/posse no RCPJ.",baseLegal:"CC; Lei 6.015/1973."},
 {id:"1.1.44",cat:"inscricao",nj:"308-5",cod:"1.1.44",titulo:"Condomínio edilício",dataEvento:"Data de registro da convenção ou da assembleia",ato:"Convenção no RI + ata de eleição do síndico no RTD; ou certidão do RI / memorial de incorporação + atas no RTD.",baseLegal:"CC; Lei 4.591/1964."},
-{id:"1.1.45",cat:"inscricao",nj:"310-7",cod:"1.1.45",titulo:"Comissão de conciliação prévia",dataEvento:"Data de registro do regimento/acordo/convenção",ato:"Regimento no MTP (empresa); acordo coletivo (sindical); convenção coletiva (intersindical).",baseLegal:"CLT arts. 625-A–625-C; Port. MTE 329/2002."},
 {id:"1.1.46",cat:"inscricao",nj:"311-5",cod:"1.1.46",titulo:"Entidade de mediação e arbitragem",dataEvento:"Data de registro do ato constitutivo",ato:"Conforme forma jurídica (associação, sociedade etc.).",baseLegal:"Lei 9.307/1996 art. 13."},
 {id:"1.1.47",cat:"inscricao",nj:"313-1",cod:"1.1.47",titulo:"Entidade sindical",dataEvento:"Data de registro do estatuto",ato:"Estatuto + ata de constituição/posse no RCPJ.",baseLegal:"CF art. 8º; CC; CLT; Lei 6.015/1973."},
 {id:"1.1.48",cat:"inscricao",nj:"320-4",cod:"1.1.48",titulo:"Estabelecimento no Brasil de fundação/associação estrangeira",dataEvento:"Data de registro do ato de deliberação",ato:"Deliberação de instalação + nomeação do representante no RCPJ. Primeiro = matriz.",baseLegal:"CC; DL 4.657/1942; Lei 6.015/1973."},
@@ -340,8 +338,6 @@ const DADOS=[
 {id:"1.1.52",cat:"inscricao",nj:"323-9",cod:"1.1.52",titulo:"Comunidade indígena",dataEvento:"Data da transmissão da solicitação",ato:"Certidão da Funai (nome, endereço, representante).",baseLegal:"Lei 6.001/1973 art. 3º."},
 {id:"1.1.53",cat:"inscricao",nj:"324-7",cod:"1.1.53",titulo:"Fundo privado",dataEvento:"Data de registro do estatuto",ato:"Estatuto no RTD.",baseLegal:"Leis 11.079/2004 e 13.800/2019."},
 {id:"1.1.54",cat:"inscricao",nj:"325-5",cod:"1.1.54",titulo:"Órgão nacional de partido político",dataEvento:"Data de registro do estatuto no RCPJ",ato:"Estatuto + ata de aprovação/designação no RCPJ da sede.",baseLegal:"CF art. 17; CC art. 44; Lei 9.096/1995 art. 8º."},
-{id:"1.1.55",cat:"inscricao",nj:"326-3",cod:"1.1.55",titulo:"Órgão regional de partido político",dataEvento:"Data de início da vigência da composição",ato:"Certidão de composição da Justiça Eleitoral.",baseLegal:"CF art. 17; Lei 9.096/1995; Res. TSE 23.571/2018 art. 20."},
-{id:"1.1.56",cat:"inscricao",nj:"327-1",cod:"1.1.56",titulo:"Órgão local de partido político",dataEvento:"Data de início da vigência da composição",ato:"Certidão de composição da Justiça Eleitoral.",baseLegal:"CF art. 17; Lei 9.096/1995; Res. TSE 23.571/2018."},
 {id:"1.1.57",cat:"inscricao",nj:"330-1",cod:"1.1.57",titulo:"Organização social (OS)",dataEvento:"Data de registro do estatuto",ato:"Conforme forma jurídica + ato de qualificação como OS.",baseLegal:"Lei 9.637/1998 arts. 1º, 2º, 11."},
 {id:"1.1.58",cat:"inscricao",nj:"399-9",cod:"1.1.58",titulo:"Associação privada",dataEvento:"Data de registro do estatuto",ato:"Estatuto + ata de constituição/posse no RCPJ.",baseLegal:"CC; Leis 6.015/1973 e 9.532/1997."},
 {id:"1.1.59",cat:"inscricao",nj:"401-4",cod:"1.1.59",titulo:"Empresa individual imobiliária — incorporação/loteamento",dataEvento:"Data do registro do empreendimento ou da 1ª alienação",ato:"Certidão do RI; ou documento de ajuste preliminar de alienação.",baseLegal:"DL 1.381/1974."},
@@ -393,7 +389,6 @@ DADOS.push(...[
 {id:"3.1.25",cat:"baixa",nj:"217-8",cod:"3.1.25",titulo:"Baixa — Estabelecimento de sociedade estrangeira no Brasil",dataEvento:"Data de registro do ato de deliberação",ato:"Ato de deliberação de extinção na JC ou RCPJ.",baseLegal:"Leis 8.934/1994, 6.015/1973."},
 {id:"3.1.26",cat:"baixa",nj:"219-4",cod:"3.1.26",titulo:"Baixa — Empresa binacional argentino-brasileira",dataEvento:"Data de registro do ato de deliberação",ato:"Ato de deliberação de extinção (JC/RCPJ).",baseLegal:"Tratado das Empresas Binacionais, art. III."},
 {id:"3.1.27",cat:"baixa",nj:"221-6",cod:"3.1.27",titulo:"Baixa — Empresa domiciliada no exterior",dataEvento:"Data da transmissão da solicitação de baixa",ato:"Ato de extinção autenticado (consular) + tradução juramentada, se estrangeiro (dispensas do Dec. 8.742/2016).",baseLegal:"CC art. 224; Dec. 8.742/2016; Lei 14.195/2021."},
-{id:"3.1.28",cat:"baixa",nj:"222-4",cod:"3.1.28",titulo:"Baixa — Clube de investimento",dataEvento:"Data de registro do ato de dissolução",ato:"Ato de dissolução na Bolsa de Valores e no RTD.",baseLegal:"CC art. 221; IN CVM 494/2011 art. 15."},
 {id:"3.1.29",cat:"baixa",nj:"222-4",cod:"3.1.29",titulo:"Baixa/suspensão — Fundo de investimento (CVM)",dataEvento:"—",ato:"Suspensão automática no CNPJ pela CVM.",baseLegal:"—"},
 {id:"3.1.32",cat:"baixa",nj:"225-9",cod:"3.1.32",titulo:"Baixa — Sociedade simples em nome coletivo",dataEvento:"Data de registro do distrato",ato:"Distrato no RCPJ.",baseLegal:"CC arts. 1.102–1.112."},
 {id:"3.1.33",cat:"baixa",nj:"226-7",cod:"3.1.33",titulo:"Baixa — Sociedade simples em comandita simples",dataEvento:"Data de registro do distrato",ato:"Distrato no RCPJ.",baseLegal:"CC arts. 1.102–1.112."},
@@ -405,7 +400,6 @@ DADOS.push(...[
 {id:"3.1.39",cat:"baixa",nj:"235-6",cod:"3.1.39",titulo:"Baixa/suspensão — Investidor não residente (CVM)",dataEvento:"—",ato:"Suspensão automática no CNPJ pela CVM.",baseLegal:"—"},
 {id:"3.1.40",cat:"baixa",nj:"303-4",cod:"3.1.40",titulo:"Baixa — Serviço notarial e registral (cartório)",dataEvento:"Data de vigência do ato legal",ato:"Ato legal de extinção publicado na forma da lei.",baseLegal:"Lei 8.935/1994 art. 44."},
 {id:"3.1.42",cat:"baixa",nj:"307-7",cod:"3.1.42",titulo:"Baixa — Serviço social autônomo",dataEvento:"Data de registro da ata de assembleia",ato:"Ata de extinção no RCPJ.",baseLegal:"CC art. 51; Lei 6.015/1973."},
-{id:"3.1.44",cat:"baixa",nj:"310-7",cod:"3.1.44",titulo:"Baixa — Comissão de conciliação prévia",dataEvento:"Data de registro do ato de extinção",ato:"Ato de extinção no MTP.",baseLegal:"Portaria MTE 329/2002 art. 5º."},
 {id:"3.1.45",cat:"baixa",nj:"311-5",cod:"3.1.45",titulo:"Baixa — Entidade de mediação e arbitragem",dataEvento:"Data de registro do ato constitutivo/extintivo",ato:"Conforme a forma jurídica adotada.",baseLegal:"CC art. 51."},
 {id:"3.1.46",cat:"baixa",nj:"313-1",cod:"3.1.46",titulo:"Baixa — Entidade sindical",dataEvento:"Data de registro da ata de assembleia",ato:"Ata de extinção no RCPJ.",baseLegal:"CC art. 51."},
 {id:"3.1.47",cat:"baixa",nj:"320-4",cod:"3.1.47",titulo:"Baixa — Estabelecimento de fundação/associação estrangeira",dataEvento:"Data de registro do ato de deliberação",ato:"Ato de deliberação de extinção no RCPJ.",baseLegal:"CC art. 1.137."},
@@ -414,8 +408,6 @@ DADOS.push(...[
 {id:"3.1.51",cat:"baixa",nj:"323-9",cod:"3.1.51",titulo:"Baixa — Comunidade indígena",dataEvento:"Data constante da declaração",ato:"Declaração da Funai atestando a extinção.",baseLegal:"Lei 6.001/1973 art. 3º."},
 {id:"3.1.52",cat:"baixa",nj:"324-7",cod:"3.1.52",titulo:"Baixa — Fundo privado",dataEvento:"Data de registro do ato de extinção",ato:"Ato de extinção no RTD.",baseLegal:"CC art. 51; Leis 11.079/2004, 13.800/2019."},
 {id:"3.1.53",cat:"baixa",nj:"325-5",cod:"3.1.53",titulo:"Baixa — Órgão nacional de partido político",dataEvento:"Data de registro da ata de extinção no RCPJ",ato:"Ata de extinção no RCPJ da sede.",baseLegal:"Lei 9.096/1995 art. 10, §2º, arts. 27–29."},
-{id:"3.1.54",cat:"baixa",nj:"326-3",cod:"3.1.54",titulo:"Baixa — Órgão regional de partido político",dataEvento:"Data de registro da ata ou fim da vigência da composição",ato:"Ata no RCPJ da sede ou certidão da Justiça Eleitoral.",baseLegal:"Lei 9.096/1995; Res. TSE 23.571/2018."},
-{id:"3.1.55",cat:"baixa",nj:"327-1",cod:"3.1.55",titulo:"Baixa — Órgão local de partido político",dataEvento:"Data de registro da ata ou fim da vigência da composição",ato:"Ata no RCPJ da sede ou certidão da Justiça Eleitoral.",baseLegal:"Lei 9.096/1995; Res. TSE 23.571/2018."},
 {id:"3.1.56",cat:"baixa",nj:"330-1",cod:"3.1.56",titulo:"Baixa — Organização social (OS)",dataEvento:"Data de registro do ato de extinção",ato:"Conforme a forma jurídica (associação, fundação etc.).",baseLegal:"CC art. 51."},
 {id:"3.1.58",cat:"baixa",nj:"401-4",cod:"3.1.58",titulo:"Baixa — Empresa individual imobiliária",dataEvento:"Data da declaração",ato:"Declaração de alienação integral e pagamento de todas as unidades/lotes/quinhões, sem registro.",baseLegal:"DL 1.381/1974 arts. 9º–10."},
 {id:"3.1.59",cat:"baixa",nj:"412-0",cod:"3.1.59",titulo:"Baixa — Produtor rural pessoa física",dataEvento:"Data do preenchimento da solicitação",ato:"Definido pelo convenente.",baseLegal:"—"},
@@ -471,14 +463,11 @@ const NORMAS=[
 [/2\.627\/1940/,"DL 2.627/1940","https://www.planalto.gov.br/ccivil_03/decreto-lei/del2627.htm"],
 [/4\.657\/1942|LINDB/,"LINDB (DL 4.657/1942)","https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657.htm"],
 [/8\.742\/2016|\b8742\b/,"Dec. 8.742/2016","https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8742.htm"],
-[/9\.580\/2018|\b9580\b/,"Dec. 9.580/2018 (RIR)","https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm"],
-[/CVM|494\/2011/,"IN CVM 494/2011","https://www.gov.br/cvm/pt-br/acesso-a-informacao-cvm"],
-[/\bTSE\b|23\.571/,"Res. TSE 23.571/2018","https://www.tse.jus.br/legislacao/codigo-eleitoral/resolucoes-do-tse"],
-[/\bMTE\b|329\/2002/,"Port. MTE 329/2002","https://www.gov.br/trabalho-e-emprego/pt-br"]
+[/9\.580\/2018|\b9580\b/,"Dec. 9.580/2018 (RIR)","https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm"]
 ];
 const RE_ART=/(?:^|[^a-zA-Z])arts?(?:\.|igos?)?\s*(\d{1,4})(?:\.(\d{3}))?/i;
 function linksBase(txt){if(!txt||txt.trim()==="—")return"";const seen=new Set(),out=[];
-for(const seg of txt.split(";")){let art=null;const m=seg.match(RE_ART);if(m)art=m[1]+(m[2]||"");
+for(const seg of txt.split(";")){let art=null;const m=seg.match(RE_ART);const multi=m&&/\d(?:\.\d{3})?[º°]?\s*(?:a\s+\d|,\s*\d)/.test(seg.slice(m.index));if(m&&!multi)art=m[1]+(m[2]||"");
 for(const [re,label,base] of NORMAS){try{if(!re.test(seg))continue;const key=label+"|"+art;if(seen.has(key))continue;seen.add(key);
 let url,lab;
 if(art&&base.includes("planalto.gov.br")){url=base+"#art"+art;lab=`${label} · art. ${art}`;}
@@ -488,7 +477,7 @@ return out.length?`<span class="law-links">${out.join("")}</span>`:"";}
 const corpo=document.getElementById('corpo'),q=document.getElementById('q'),rcount=document.getElementById('rcount'),mais=document.getElementById('mais'),vazio=document.getElementById('vazio'),fgrupo=document.getElementById('fgrupo'),ford=document.getElementById('ford');
 document.getElementById('tot').textContent=DADOS.length;
 let fcat="",pag=1;const POR=22;
-function grupo(r){const nj=r.nj;if(/101|11[0-9]|12[0-9]|13[0-9]/.test(nj)&&r.cat==="inscricao")return"publico";if(/20[1-9]|21[0-9]|22[0-9]|23[0-9]/.test(nj))return"empresarial";if(/30[0-9]|31[0-9]|32[0-9]|39[0-9]|40[0-9]|41[0-9]|50[0-9]/.test(nj))return"entidades";return"semnj";}
+function grupo(r){const nj=r.nj;if(/101|11[0-9]|12[0-9]|13[0-9]/.test(nj))return"publico";if(/20[1-9]|21[0-9]|22[0-9]|23[0-9]/.test(nj))return"empresarial";if(/30[0-9]|31[0-9]|32[0-9]|39[0-9]|40[0-9]|41[0-9]|50[0-9]/.test(nj))return"entidades";return"semnj";}
 function filtrados(){const t=norm(q.value.trim());let L=DADOS.filter(r=>{if(fcat&&r.cat!==fcat)return false;if(fgrupo.value&&grupo(r)!==fgrupo.value)return false;if(!t)return true;return norm(r.nj+" "+r.cod+" "+r.titulo+" "+r.ato+" "+r.baseLegal).includes(t);});
 L.sort((a,b)=>ford.value==="titulo"?a.titulo.localeCompare(b.titulo,"pt-BR"):a.cod.localeCompare(b.cod,"pt-BR",{numeric:true}));return L;}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
